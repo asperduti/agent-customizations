@@ -50,7 +50,7 @@ The script automatically executes:
 5. **Optional AdSense Readiness Probes (`--adsense`):**
    * Probes `/ads.txt` and common legal/trust/E-E-A-T paths (Spanish & English privacy, cookies, terms/legal notice, about, contact), checks footer completeness, detects placeholder/dev artifacts, and evaluates total indexable page count and average content depth.
 
-## Step 2: Mandatory Manual Raw-HTML Verification (Avoid False Positives!)
+## Step 2: Mandatory Manual Raw-HTML Verification (Avoid False Positives)
 
 Never rely on parser output alone. Always save and inspect cleaned HTML (with large `<style>` blocks stripped) for:
 1. **Homepage**
