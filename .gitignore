@@ -1,0 +1,21 @@
+# Secrets & local environment
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Audit output artifacts
+seo_audit_snapshot*.json
+lh_*.json
+*_clean.html
+
+# OS
+.DS_Store
+Thumbs.db
